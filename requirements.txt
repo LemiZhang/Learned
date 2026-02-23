@@ -1,0 +1,36 @@
+# =========================================================
+# AI101 (Codespaces) unified environment - CPU friendly
+# =========================================================
+# CPU PyTorch wheels（避免下载 CUDA 巨包）
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+numpy==1.26.4
+scipy==1.15.0
+tqdm==4.67.1
+matplotlib==3.10.0
+Pillow
+
+torch==2.1.2+cpu
+torchvision==0.16.2+cpu
+torchaudio==2.1.2+cpu
+
+transformers==4.48.0
+accelerate==1.2.1
+datasets==3.2.0
+huggingface-hub==0.27.1
+tokenizers==0.21.0
+safetensors==0.5.0
+sentencepiece==0.2.0
+einops==0.8.0
+
+diffusers==0.32.1
+
+llama-cpp-python==0.3.16
+
+# 音频读写（生成 wav 用）
+soundfile==0.13.0
+librosa==0.10.2.post1
+soxr==0.5.0.post1
+
+ipykernel
